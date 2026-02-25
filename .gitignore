@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.helix/
+*.log
+.DS_Store
+*.profile.json
+*.hxc
+.env.local
+.env.*.local

@@ -1,0 +1,37 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "allowJs": true,
+    "checkJs": false,
+    "jsx": "preserve",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "outDir": "./dist",
+    "rootDir": "./",
+    "paths": {
+      "@helix/runtime": ["./packages/runtime/src"],
+      "@helix/server": ["./packages/server/src"],
+      "@helix/compiler": ["./packages/compiler/src"],
+      "@helix/adapter-node": ["./packages/adapter-node/src"],
+      "@helix/adapter-edge": ["./packages/adapter-edge/src"],
+      "@helix/codec": ["./packages/codec/src"],
+      "@helix/compute": ["./packages/compute/src"],
+      "@helix/chronicle": ["./packages/chronicle/src"]
+    }
+  },
+  "include": ["**/*.ts", "**/*.tsx"],
+  "exclude": ["node_modules", "dist"]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "@helix/adapter-node",
+  "version": "0.5.0",
+  "description": "Helix Node.js adapter",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@helix/server": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  }
+}

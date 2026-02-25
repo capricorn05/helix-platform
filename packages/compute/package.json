@@ -1,0 +1,21 @@
+{
+  "name": "@helix/compute",
+  "version": "0.5.0",
+  "description": "Helix automatic compute placement (Tasks)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@helix/server": "*",
+    "@helix/codec": "*"
+  }
+}

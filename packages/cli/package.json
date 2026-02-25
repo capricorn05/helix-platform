@@ -1,0 +1,17 @@
+{
+  "name": "@helix/cli",
+  "version": "0.5.0",
+  "description": "Helix CLI - build, dev, preview",
+  "type": "module",
+  "bin": {
+    "helix": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@helix/compiler": "*",
+    "@helix/adapter-node": "*"
+  }
+}
